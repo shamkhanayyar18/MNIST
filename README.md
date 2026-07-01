@@ -91,13 +91,13 @@ The model achieved **97.82% test accuracy** on unseen handwritten digit images.
 
 ## Backend Deployment
 
-The backend API was developed using FastAPI with a `/predict` route and Deployed on Hugging Face. The trained TensorFlow model is loaded and used for prediction through API requests. Backend Deployed URL: https://saqib21-ann-mnist-backend.hf.space
+The backend API was developed using FastAPI with a `/predict` route and Deployed on Hugging Face. The trained TensorFlow model is loaded and used for prediction through API requests. Backend Deployed URL: https://shamkha-mnist-backend.hf.space
 
 ---
 
 ## Frontend Deployment
 
-The frontend of this project was developed using Streamlit and deployed successfully. The web application allows users to upload a handwritten digit image for prediction. Frontend Deployed URL: https://ann-mnist-project.streamlit.app/
+The frontend of this project was developed using Streamlit and deployed successfully. The web application allows users to upload a handwritten digit image for prediction. Frontend Deployed URL: https://mnist-project-shamkha.streamlit.app
 
 ### How it Works
 1. The user uploads a handwritten digit image.
